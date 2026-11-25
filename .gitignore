@@ -41,3 +41,11 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Auto-ignored for GitHub migration
+!.env.example
+node_modules/
+.venv/
+venv/
+__pycache__/
+
